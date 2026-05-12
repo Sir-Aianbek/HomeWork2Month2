@@ -72,10 +72,10 @@ class MyApp extends StatelessWidget {
                   Expanded(
                     child: ProductCard(
                       image: 'images/shoes.jpg',
-                      title: 'Headphones',
+                      title: 'Shoes Blue',
                       price: '\$210',
                       sale: true,
-                      category: 'Audio',    // Задание 1
+                      category: 'Shoes',    // Задание 1
                       rating: 3,            // Задание 2: 3 звезды из 5
                     ),
                   ),
