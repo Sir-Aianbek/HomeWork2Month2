@@ -1,3 +1,2 @@
-# home_work2_month2
-
-A new Flutter project.
+# HomeWork2Month2
+Сделать улучшенную карточку товара, основанную на ProductCard.
